@@ -1,0 +1,26 @@
+{
+  "filename": "AI.pdf",
+  "total_pages": 5,
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Artificial Intelligence Overview - Page 1\nArtificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially\ncomputer systems. Specific applications of AI include expert systems, natural language processing\n(NLP), speech recognition, and machine vision.\nAI enables computers to perform cognitive tasks such as learning, reasoning, problem-solving,\nperception, and decision-making. Machine learning is a foundational subset of AI that allows systems\nto learn from data and improve performance without being explicitly programmed for every rule.\nModern AI systems can analyze large volumes of information, recognize complex patterns, and make\npredictions based on historical and real-time data."
+    },
+    {
+      "page_number": 2,
+      "text": "Applications of AI - Page 2\nApplications of AI span healthcare, education, transportation, finance, manufacturing, and customer\nservice. In healthcare, AI assists doctors in analyzing medical images, detecting diseases early,\ndiscovering new drugs, and supporting clinical decision-making.\nIn education, AI provides personalized learning experiences and intelligent tutoring systems.\nAutonomous vehicles use computer vision and sensor fusion to recognize roads, detect obstacles,\nand make driving decisions. In banking and finance, AI detects fraudulent transactions, scores credit\nrisk, and automates algorithmic trading. Businesses also deploy virtual assistants, chatbots, and\nrecommendation systems to improve customer support and automate daily operations."
+    },
+    {
+      "page_number": 3,
+      "text": "Benefits and Advantages of AI - Page 3\nThe benefits of AI and the key advantages of AI make it transformative across industries:\n1. Automation of repetitive tasks: AI-powered software and robots perform routine, high-volume tasks\nwith high speed, accuracy, and consistency.\n2. Faster data analysis and decision support: AI processes massive datasets far faster than humans,\nuncovering insights that support medical, scientific, and business decisions.\n3. 24/7 availability and scalability: Intelligent systems operate continuously without fatigue, improving\ncustomer service response times and operational productivity.\n4. Reduced human error: In domains such as medical diagnostics, quality inspection, and financial\nauditing, AI reduces errors caused by fatigue or oversight.\n5. Scientific innovation: AI accelerates research in climate modeling, genomics, and materials\nscience."
+    },
+    {
+      "page_number": 4,
+      "text": "Disadvantages and Challenges of AI - Page 4\nDespite its strengths, there are important disadvantages of AI and societal challenges to manage:\n1. Job displacement: Automation of routine clerical, manufacturing, and analytical roles can displace\nworkers and require large-scale workforce reskilling.\n2. Data privacy and security risks: AI systems often rely on vast personal datasets, creating risks of\ndata breaches, unauthorized surveillance, and adversarial attacks.\n3. Algorithmic bias and fairness: Models trained on biased historical data can perpetuate or amplify\nunfair decisions in hiring, lending, or criminal justice.\n4. High development cost and energy usage: Training large AI models requires expensive computing\nhardware, specialized talent, and substantial electrical energy.\n5. Lack of transparency and accountability: Complex models can act as black boxes, making human\nsupervision, explainability, and clear regulations essential for responsible AI."
+    },
+    {
+      "page_number": 5,
+      "text": "Generative AI - Page 5\nGenerative AI is a branch of artificial intelligence capable of creating new content such as text,\nimages, audio, video, and software code based on patterns learned from training data. Unlike\ntraditional discriminative AI models that classify or predict labels, Generative AI synthesizes original\noutputs in response to user prompts.\nModern Generative AI is powered by foundation models, including Large Language Models (LLMs)\nbuilt on Transformer architectures for text generation and diffusion models for image and video\nsynthesis. Common applications of Generative AI include document summarization, conversational\nchatbots, code generation, creative design, and synthetic data creation. Key risks of Generative AI\ninclude factual hallucinations, misinformation, deepfakes, copyright concerns, and data leakage."
+    }
+  ]
+}

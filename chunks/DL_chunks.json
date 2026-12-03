@@ -1,0 +1,24 @@
+{
+    "filename": "DL.pdf",
+    "total_chunks": 3,
+    "chunks": [
+        {
+            "chunk_id": "DL.pdf_page1_chunk1",
+            "filename": "DL.pdf",
+            "page_number": 1,
+            "chunk_text": "Deep Learning and Neural Networks - Page 1 Deep Learning (DL) is a specialized subfield of machine learning based on artificial neural networks with multiple representation layers. Inspired loosely by biological neurons, each layer transforms its inputs using learned weights and non-linear activation functions. Deep neural networks learn hierarchical representations automatically from raw data?such as pixels, audio waveforms, or text tokens?reducing the need for manual feature engineering. Training typically uses gradient descent and backpropagation to minimize a loss function across large datasets."
+        },
+        {
+            "chunk_id": "DL.pdf_page2_chunk1",
+            "filename": "DL.pdf",
+            "page_number": 2,
+            "chunk_text": "Deep Learning Architectures - Page 2 Prominent deep learning architectures are tailored to different data modalities: 1. Convolutional Neural Networks (CNNs): Use spatial filters to excel at computer vision tasks including image classification, object detection, and medical image analysis. 2. Recurrent Neural Networks (RNNs) and LSTMs: Process sequential data such as time series and speech. 3. Transformer Architectures: Rely on self-attention mechanisms to model long-range dependencies in parallel, serving as the backbone of Large Language Models (LLMs) and modern Generative AI systems. 4. Diffusion Models and GANs: Specialized generative deep learning architectures used for creating realistic images, audio, and video."
+        },
+        {
+            "chunk_id": "DL.pdf_page3_chunk1",
+            "filename": "DL.pdf",
+            "page_number": 3,
+            "chunk_text": "Advantages, Limitations, and Applications of Deep Learning - Page 3 Deep learning achieves state-of-the-art accuracy on unstructured data powering speech recognition, machine translation, autonomous driving perception, protein folding, and generative AI assistants. Its major strength is automatic feature learning at scale. Key limitations of deep learning include the requirement for massive labeled or unlabeled datasets, high GPU or TPU compute costs during training, significant energy consumption, and limited interpretability compared with simpler statistical models."
+        }
+    ]
+}

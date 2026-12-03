@@ -1,0 +1,24 @@
+{
+    "filename": "ML.pdf",
+    "total_chunks": 3,
+    "chunks": [
+        {
+            "chunk_id": "ML.pdf_page1_chunk1",
+            "filename": "ML.pdf",
+            "page_number": 1,
+            "chunk_text": "Machine Learning Fundamentals - Page 1 Machine Learning (ML) is a subset of artificial intelligence focused on building systems that learn from data and improve their accuracy over time without being explicitly programmed. Instead of relying on hand-crafted rules, machine learning algorithms identify statistical patterns in training datasets to make predictions or decisions on unseen data. A typical machine learning workflow includes data collection, data cleaning and feature engineering, model selection, training, evaluation on validation and test sets, and deployment. Model quality depends heavily on the relevance, volume, and cleanliness of the underlying training data."
+        },
+        {
+            "chunk_id": "ML.pdf_page2_chunk1",
+            "filename": "ML.pdf",
+            "page_number": 2,
+            "chunk_text": "Machine Learning Paradigms - Page 2 Machine learning paradigms are commonly grouped into four main categories: 1. Supervised Learning: Models learn from labeled input-output pairs to perform classification or regression. Common algorithms include linear regression, logistic regression, decision trees, random forests, and support vector machines (SVMs). 2. Unsupervised Learning: Models discover hidden structure in unlabeled data using clustering (such as k-means) or dimensionality reduction (such as PCA). 3. Semi-Supervised Learning: Combines a small set of labeled examples with a large pool of unlabeled data. 4. Reinforcement Learning: An agent learns optimal actions through trial and error by receiving rewards or penalties in an environment."
+        },
+        {
+            "chunk_id": "ML.pdf_page3_chunk1",
+            "filename": "ML.pdf",
+            "page_number": 3,
+            "chunk_text": "Advantages, Challenges, and Applications of Machine Learning - Page 3 Machine learning excels at automating complex pattern recognition in fraud detection, spam filtering, recommendation engines, customer churn prediction, and predictive maintenance. Its primary advantages include adaptability to new data trends and the ability to handle high-dimensional datasets. However, machine learning faces challenges such as overfitting (memorizing training noise instead of generalizing), underfitting, sensitivity to noisy or imbalanced data, and the need for ongoing model monitoring to prevent performance drift in production."
+        }
+    ]
+}

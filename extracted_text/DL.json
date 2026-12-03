@@ -1,0 +1,18 @@
+{
+  "filename": "DL.pdf",
+  "total_pages": 3,
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Deep Learning and Neural Networks - Page 1\nDeep Learning (DL) is a specialized subfield of machine learning based on artificial neural networks\nwith multiple representation layers. Inspired loosely by biological neurons, each layer transforms its\ninputs using learned weights and non-linear activation functions.\nDeep neural networks learn hierarchical representations automatically from raw data?such as pixels,\naudio waveforms, or text tokens?reducing the need for manual feature engineering. Training typically\nuses gradient descent and backpropagation to minimize a loss function across large datasets."
+    },
+    {
+      "page_number": 2,
+      "text": "Deep Learning Architectures - Page 2\nProminent deep learning architectures are tailored to different data modalities:\n1. Convolutional Neural Networks (CNNs): Use spatial filters to excel at computer vision tasks\nincluding image classification, object detection, and medical image analysis.\n2. Recurrent Neural Networks (RNNs) and LSTMs: Process sequential data such as time series and\nspeech.\n3. Transformer Architectures: Rely on self-attention mechanisms to model long-range dependencies\nin parallel, serving as the backbone of Large Language Models (LLMs) and modern Generative AI\nsystems.\n4. Diffusion Models and GANs: Specialized generative deep learning architectures used for creating\nrealistic images, audio, and video."
+    },
+    {
+      "page_number": 3,
+      "text": "Advantages, Limitations, and Applications of Deep Learning - Page 3\nDeep learning achieves state-of-the-art accuracy on unstructured data powering speech recognition,\nmachine translation, autonomous driving perception, protein folding, and generative AI assistants. Its\nmajor strength is automatic feature learning at scale.\nKey limitations of deep learning include the requirement for massive labeled or unlabeled datasets,\nhigh GPU or TPU compute costs during training, significant energy consumption, and limited\ninterpretability compared with simpler statistical models."
+    }
+  ]
+}

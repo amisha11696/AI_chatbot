@@ -1,0 +1,36 @@
+{
+    "filename": "AI.pdf",
+    "total_chunks": 5,
+    "chunks": [
+        {
+            "chunk_id": "AI.pdf_page1_chunk1",
+            "filename": "AI.pdf",
+            "page_number": 1,
+            "chunk_text": "Artificial Intelligence Overview - Page 1 Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. Specific applications of AI include expert systems, natural language processing (NLP), speech recognition, and machine vision. AI enables computers to perform cognitive tasks such as learning, reasoning, problem-solving, perception, and decision-making. Machine learning is a foundational subset of AI that allows systems to learn from data and improve performance without being explicitly programmed for every rule. Modern AI systems can analyze large volumes of information, recognize complex patterns, and make predictions based on historical and real-time data."
+        },
+        {
+            "chunk_id": "AI.pdf_page2_chunk1",
+            "filename": "AI.pdf",
+            "page_number": 2,
+            "chunk_text": "Applications of AI - Page 2 Applications of AI span healthcare, education, transportation, finance, manufacturing, and customer service. In healthcare, AI assists doctors in analyzing medical images, detecting diseases early, discovering new drugs, and supporting clinical decision-making. In education, AI provides personalized learning experiences and intelligent tutoring systems. Autonomous vehicles use computer vision and sensor fusion to recognize roads, detect obstacles, and make driving decisions. In banking and finance, AI detects fraudulent transactions, scores credit risk, and automates algorithmic trading. Businesses also deploy virtual assistants, chatbots, and recommendation systems to improve customer support and automate daily operations."
+        },
+        {
+            "chunk_id": "AI.pdf_page3_chunk1",
+            "filename": "AI.pdf",
+            "page_number": 3,
+            "chunk_text": "Benefits and Advantages of AI - Page 3 The benefits of AI and the key advantages of AI make it transformative across industries: 1. Automation of repetitive tasks: AI-powered software and robots perform routine, high-volume tasks with high speed, accuracy, and consistency. 2. Faster data analysis and decision support: AI processes massive datasets far faster than humans, uncovering insights that support medical, scientific, and business decisions. 3. 24/7 availability and scalability: Intelligent systems operate continuously without fatigue, improving customer service response times and operational productivity. 4. Reduced human error: In domains such as medical diagnostics, quality inspection, and financial auditing, AI reduces errors caused by fatigue or oversight. 5. Scientific innovation: AI accelerates research in climate modeling, genomics, and materials science."
+        },
+        {
+            "chunk_id": "AI.pdf_page4_chunk1",
+            "filename": "AI.pdf",
+            "page_number": 4,
+            "chunk_text": "Disadvantages and Challenges of AI - Page 4 Despite its strengths, there are important disadvantages of AI and societal challenges to manage: 1. Job displacement: Automation of routine clerical, manufacturing, and analytical roles can displace workers and require large-scale workforce reskilling. 2. Data privacy and security risks: AI systems often rely on vast personal datasets, creating risks of data breaches, unauthorized surveillance, and adversarial attacks. 3. Algorithmic bias and fairness: Models trained on biased historical data can perpetuate or amplify unfair decisions in hiring, lending, or criminal justice. 4. High development cost and energy usage: Training large AI models requires expensive computing hardware, specialized talent, and substantial electrical energy. 5. Lack of transparency and accountability: Complex models can act as black boxes, making human supervision, explainability, and clear regulations essential for responsible AI."
+        },
+        {
+            "chunk_id": "AI.pdf_page5_chunk1",
+            "filename": "AI.pdf",
+            "page_number": 5,
+            "chunk_text": "Generative AI - Page 5 Generative AI is a branch of artificial intelligence capable of creating new content such as text, images, audio, video, and software code based on patterns learned from training data. Unlike traditional discriminative AI models that classify or predict labels, Generative AI synthesizes original outputs in response to user prompts. Modern Generative AI is powered by foundation models, including Large Language Models (LLMs) built on Transformer architectures for text generation and diffusion models for image and video synthesis. Common applications of Generative AI include document summarization, conversational chatbots, code generation, creative design, and synthetic data creation. Key risks of Generative AI include factual hallucinations, misinformation, deepfakes, copyright concerns, and data leakage."
+        }
+    ]
+}

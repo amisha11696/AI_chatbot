@@ -1,0 +1,18 @@
+{
+  "filename": "ML.pdf",
+  "total_pages": 3,
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Machine Learning Fundamentals - Page 1\nMachine Learning (ML) is a subset of artificial intelligence focused on building systems that learn from\ndata and improve their accuracy over time without being explicitly programmed. Instead of relying on\nhand-crafted rules, machine learning algorithms identify statistical patterns in training datasets to\nmake predictions or decisions on unseen data.\nA typical machine learning workflow includes data collection, data cleaning and feature engineering,\nmodel selection, training, evaluation on validation and test sets, and deployment. Model quality\ndepends heavily on the relevance, volume, and cleanliness of the underlying training data."
+    },
+    {
+      "page_number": 2,
+      "text": "Machine Learning Paradigms - Page 2\nMachine learning paradigms are commonly grouped into four main categories:\n1. Supervised Learning: Models learn from labeled input-output pairs to perform classification or\nregression. Common algorithms include linear regression, logistic regression, decision trees, random\nforests, and support vector machines (SVMs).\n2. Unsupervised Learning: Models discover hidden structure in unlabeled data using clustering (such\nas k-means) or dimensionality reduction (such as PCA).\n3. Semi-Supervised Learning: Combines a small set of labeled examples with a large pool of\nunlabeled data.\n4. Reinforcement Learning: An agent learns optimal actions through trial and error by receiving\nrewards or penalties in an environment."
+    },
+    {
+      "page_number": 3,
+      "text": "Advantages, Challenges, and Applications of Machine Learning - Page 3\nMachine learning excels at automating complex pattern recognition in fraud detection, spam filtering,\nrecommendation engines, customer churn prediction, and predictive maintenance. Its primary\nadvantages include adaptability to new data trends and the ability to handle high-dimensional\ndatasets.\nHowever, machine learning faces challenges such as overfitting (memorizing training noise instead of\ngeneralizing), underfitting, sensitivity to noisy or imbalanced data, and the need for ongoing model\nmonitoring to prevent performance drift in production."
+    }
+  ]
+}
